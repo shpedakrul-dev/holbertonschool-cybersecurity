@@ -1,5 +1,4 @@
 #!/bin/bash
-# Makes logs in directory $1 readable by group $2, now and after rotation
 mkdir -p "$1"
 chown root:$2 "$1"
 chmod 2750 "$1"
